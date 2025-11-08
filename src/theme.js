@@ -1,135 +1,149 @@
 import { createTheme } from '@mui/material/styles';
 
-// Colores basados en el logo de Colombina (azul oscuro y detalles claros) con mejoras modernas
+// Tema premium con paleta avanzada y efectos modernos
 const theme = createTheme({
   palette: {
     primary: {
-      main: '#1e3a8a', // Azul oscuro de Colombina
-      light: '#3b5fb8',
-      dark: '#0f1f5c',
+      main: '#0f172a', // Azul profundo premium
+      light: '#1e293b',
+      dark: '#020617',
       contrastText: '#ffffff',
     },
     secondary: {
-      main: '#3b82f6', // Azul medio
-      light: '#60a5fa',
-      dark: '#2563eb',
+      main: '#7c3aed', // Púrpura moderno
+      light: '#a855f7',
+      dark: '#581c87',
       contrastText: '#ffffff',
     },
     background: {
-      default: '#f8fafc', // Más claro y moderno
+      default: '#fafafa', // Fondo ultra limpio
       paper: '#ffffff',
     },
     text: {
-      primary: '#1e293b', // Más oscuro para mejor contraste
-      secondary: '#64748b', // Mejor gris
+      primary: '#0f172a', // Texto premium
+      secondary: '#64748b',
     },
     success: {
-      main: '#10b981',
-      light: '#34d399',
-      dark: '#059669',
+      main: '#059669',
+      light: '#10b981',
+      dark: '#047857',
     },
     warning: {
-      main: '#f59e0b',
-      light: '#fbbf24',
-      dark: '#d97706',
+      main: '#d97706',
+      light: '#f59e0b',
+      dark: '#b45309',
     },
     error: {
-      main: '#ef4444',
-      light: '#f87171',
-      dark: '#dc2626',
+      main: '#dc2626',
+      light: '#ef4444',
+      dark: '#b91c1c',
     },
     info: {
-      main: '#3b82f6',
-      light: '#60a5fa',
-      dark: '#2563eb',
+      main: '#0284c7',
+      light: '#0ea5e9',
+      dark: '#0369a1',
     },
     grey: {
-      50: '#f8fafc',
-      100: '#f1f5f9',
-      200: '#e2e8f0',
-      300: '#cbd5e1',
-      400: '#94a3b8',
-      500: '#64748b',
-      600: '#475569',
-      700: '#334155',
-      800: '#1e293b',
-      900: '#0f172a',
+      50: '#fafafa',
+      100: '#f4f4f5',
+      200: '#e4e4e7',
+      300: '#d4d4d8',
+      400: '#a1a1aa',
+      500: '#71717a',
+      600: '#52525b',
+      700: '#3f3f46',
+      800: '#27272a',
+      900: '#18181b',
     },
   },
   typography: {
-    fontFamily: '"Inter", "Roboto", "Helvetica", "Arial", sans-serif',
+    fontFamily: '"Inter", "SF Pro Display", "Roboto", "Helvetica", "Arial", sans-serif',
     h1: {
-      fontWeight: 800,
-      letterSpacing: '-1px',
-      lineHeight: 1.2,
+      fontWeight: 900,
+      letterSpacing: '-1.5px',
+      lineHeight: 1.1,
+      fontSize: '3.5rem',
     },
     h2: {
-      fontWeight: 700,
-      letterSpacing: '-0.8px',
-      lineHeight: 1.3,
+      fontWeight: 800,
+      letterSpacing: '-1.2px',
+      lineHeight: 1.2,
+      fontSize: '2.5rem',
     },
     h3: {
       fontWeight: 700,
-      letterSpacing: '-0.6px',
+      letterSpacing: '-0.8px',
       lineHeight: 1.3,
+      fontSize: '2rem',
     },
     h4: {
       fontWeight: 700,
       letterSpacing: '-0.5px',
       lineHeight: 1.4,
+      fontSize: '1.5rem',
     },
     h5: {
-      fontWeight: 700,
+      fontWeight: 600,
       letterSpacing: '-0.3px',
       lineHeight: 1.4,
+      fontSize: '1.25rem',
     },
     h6: {
       fontWeight: 600,
       letterSpacing: '-0.2px',
       lineHeight: 1.5,
+      fontSize: '1.125rem',
     },
     subtitle1: {
       fontWeight: 600,
       letterSpacing: '0.1px',
       lineHeight: 1.5,
+      fontSize: '1rem',
     },
     subtitle2: {
       fontWeight: 600,
       letterSpacing: '0.1px',
       lineHeight: 1.5,
+      fontSize: '0.875rem',
     },
     body1: {
       fontWeight: 400,
-      letterSpacing: '0.2px',
+      letterSpacing: '0.15px',
       lineHeight: 1.6,
+      fontSize: '1rem',
     },
     body2: {
       fontWeight: 400,
       letterSpacing: '0.1px',
       lineHeight: 1.6,
+      fontSize: '0.875rem',
     },
     button: {
       fontWeight: 600,
-      letterSpacing: '0.3px',
+      letterSpacing: '0.4px',
       textTransform: 'none',
+      fontSize: '0.875rem',
     },
     caption: {
       fontWeight: 500,
-      letterSpacing: '0.4px',
+      letterSpacing: '0.5px',
       lineHeight: 1.5,
+      fontSize: '0.75rem',
     },
     overline: {
-      fontWeight: 600,
-      letterSpacing: '1px',
+      fontWeight: 700,
+      letterSpacing: '1.5px',
       textTransform: 'uppercase',
+      fontSize: '0.75rem',
     },
   },
   shape: {
-    borderRadius: 16, // Más redondeado para un look moderno
+    borderRadius: 20, // Bordes ultra modernos
   },
-  spacing: 8, // Base spacing unit
+  spacing: 8,
   shadows: [
     'none',
+    '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
     '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)',
     '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
     '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
